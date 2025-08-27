@@ -27,3 +27,10 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+# Ignore everything inside src/kh/edu/cstad/program
+src/kh/edu/cstad/program/*
+
+# But don't ignore the homework folder
+!src/kh/edu/cstad/program/homework/
+
+
